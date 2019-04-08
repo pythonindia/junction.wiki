@@ -20,7 +20,7 @@ The talk title can be straightforward/precise or descriptive. Examples -
 ## The Description
 Keep your description elaborate. It should state the problem, how you are trying to solve the problem and what are the take away for the audience. Remember, description is the part where you can convince the selection team that you know what you are talking about. 
 
-Also, to make your proposal even more better you can add an outline section at end of the description. Outline should list out the topics you cover in the talk and roughly how much time you are going to take to deliver them.
+Also, to make it better you can add an outline section at end of the description. Outline should list out the topics you cover in the talk and roughly how much time you are going to take to deliver them.
 
 ## Making it even better
 The more details you add to your proposal, you will bring more clarity to the selection committee. People prefer clarity over back and forth. So if you have your slides ready, don't hesitate to attach them to the proposal. It need not be complete, just a skeleton would also do. 
