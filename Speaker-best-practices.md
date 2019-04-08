@@ -23,15 +23,15 @@ Keep your description elaborate. It should state the problem, how you are trying
 Also, to make it better you can add an outline section at end of the description. Outline should list out the topics you cover in the talk and roughly how much time you are going to take to deliver them.
 
 ## Making it even better
-The more details you add to your proposal, you will bring more clarity to the selection committee. People prefer clarity over back and forth. So if you have your slides ready, don't hesitate to attach them to the proposal. It need not be complete, just a skeleton would also do. 
+The more details you add to your proposal, you will bring more clarity to the selection committee. If you have your slides ready, don't hesitate to attach them to the proposal. It need not be complete, just a skeleton would also do. 
 
 You can try to take a casual 2 minute video if possible and link it to the proposal. This will showcase your presentation style and the increases the odds of your proposal getting selected.
 
 ## Promotional content
 
-The talk content should not look promotional. If you're talking about a commercialized project (including open source), make it sufficiently generic. Cover the alternatives, and the flip-sides too. Make the language neutral and objective.  
+The talk content should not look promotional. If you're talking about a commercialized project (including an open sourced one), make it sufficiently generic. Cover the alternatives and the flip-sides. Make the language neutral and objective.  
 
-For example, instead of - 'Simplified infrastructure using AWS Lambda', try something like 'Infrastructure using function as a service, a comparative study across AWS, Azure and GCP'
+For example, instead of - 'Simplified infrastructure using AWS Lambda', try something like 'Simplified Infrastructure using function as a service, a comparative study across AWS, Azure and GCP'
 
 
 
