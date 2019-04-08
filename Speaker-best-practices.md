@@ -7,6 +7,7 @@
 * Add slides if present
 * Keep the [code of conduct](https://in.pycon.org/2019/code-of-conduct.html) in mind
 * Don't let the talk look promotional
+* Don't bother about the voting system
 
 ## The Title
 Title is going to be the one line elevator pitch for your talk. This is going to be your first impression for both selection committee and audience. Your title will be listed with hundreds of proposals from various speakers when selection committee  goes through them, even though selection doesn't solely depend on the title of the talk but remember, first impression is the best impression.
@@ -34,4 +35,9 @@ The talk content should not look promotional. If you're talking about a commerci
 For example, instead of - 'Simplified infrastructure using AWS Lambda', try something like 'Simplified Infrastructure using function as a service, a comparative study across AWS, Azure and GCP'
 
 If you really need to promote something, contact the sponsorship team.
+
+## The voting system
+
+The CFP software (Junction) has a voting feature in the UI that allows anyone to vote on any proposals. However, the **votes are not used as a criteria for selection**. The selection team uses a completely separate system to review the talks. 
+
 
