@@ -14,7 +14,7 @@ Your title will be also listed along with all the talks on the conference day fo
 
 The talk title can be straightforward/precise or descriptive. Examples -
 
-"Meta classes: a deep dive" - straightforward
+"Meta classes: a deep dive" - straightforward  
 "Lessons learnt while scaling Django + Postgresql infrastructure" - descriptive
 
 ## The Description
