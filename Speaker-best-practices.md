@@ -1,5 +1,5 @@
 
-## Summary -
+## Summary
 
 * Make the title informative and persuasive (details below)
 * Add sufficient detail to the description (details below)
