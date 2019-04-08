@@ -1,12 +1,12 @@
 
 ## Summary
 
-* Make the title informative and persuasive (details below)
-* Add sufficient detail to the description (details below)
-* Add a two minute video about the talk
-* Add slides if you have them ready
+* Make the title informative and persuasive
+* Add sufficient detail to the description
+* Add a two minute video
+* Add slides if present
 * Keep the [code of conduct](https://in.pycon.org/2019/code-of-conduct.html) in mind
-* Don't let the talk look promotional (details below)
+* Don't let the talk look promotional
 
 ## The Title
 Title is going to be the one line elevator pitch for your talk. This is going to be your first impression for both selection committee and audience. Your title will be listed with hundreds of proposals from various speakers when selection committee  goes through them, even though selection doesn't solely depend on the title of the talk but remember, first impression is the best impression.
@@ -33,5 +33,5 @@ The talk content should not look promotional. If you're talking about a commerci
 
 For example, instead of - 'Simplified infrastructure using AWS Lambda', try something like 'Simplified Infrastructure using function as a service, a comparative study across AWS, Azure and GCP'
 
-
+If you really need to promote something, contact the sponsorship team.
 
