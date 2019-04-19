@@ -41,3 +41,13 @@ If you really need to promote something, contact the sponsorship team.
 The CFP software (Junction) has a voting feature in the UI that allows anyone to vote on any proposals. However, the **votes are not used as a criteria for selection**. The selection team uses a completely separate system to review the talks. 
 
 
+## Samples
+
+Here are some proposals from 2018 edition that we think are well written:
+
+- [https://in.pycon.org/cfp/2018/proposals/speed-up-your-python-modules-using-rust~elNrb](https://in.pycon.org/cfp/2018/proposals/speed-up-your-python-modules-using-rust~elNrb)
+- [https://in.pycon.org/cfp/2018/proposals/processing-videos-effectively-piping-the-parallelism-out-of-python~ejkva/](https://in.pycon.org/cfp/2018/proposals/processing-videos-effectively-piping-the-parallelism-out-of-python~ejkva/)
+- [https://in.pycon.org/cfp/2018/proposals/learn-guitar-via-python-programming-midi-parsing~bDAyd/](https://in.pycon.org/cfp/2018/proposals/learn-guitar-via-python-programming-midi-parsing~bDAyd/)
+
+(This is not to say that these topics are better than others. Its about how well the proposal is written)
+
