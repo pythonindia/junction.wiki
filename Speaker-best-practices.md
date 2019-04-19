@@ -41,7 +41,7 @@ If you really need to promote something, contact the sponsorship team.
 The CFP software (Junction) has a voting feature in the UI that allows anyone to vote on any proposals. However, the **votes are not used as a criteria for selection**. The selection team uses a completely separate system to review the talks. 
 
 
-## Samples
+## Examples
 
 Here are some proposals from 2018 edition that we think are well written:
 
