@@ -1,4 +1,4 @@
-Before you start, please keep in mind that
+### Things to keep in mind
 
 - [ ] Feedback should be welcoming and constructive      
 - [ ] Be kind. No passive aggressive feedbacks
