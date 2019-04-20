@@ -2,7 +2,7 @@
 
 - [ ] Feedback should be welcoming and constructive      
 - [ ] Be kind. No passive aggressive feedbacks
-- [ ] CoC also applies to organisers
+- [ ] CoC also applies to organisers and volunteers
 
 
 ## CFP Checklist  
