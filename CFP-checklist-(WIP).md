@@ -23,7 +23,7 @@ not promoting their business.
 - [ ] The description is elaborate enough
 
 - [ ] The topic is ethical
-  - Any part of the topic should not be infringement of privacy or others rights
+  - Any part of the topic should not be infringement of privacy or other rights
 
 - [ ] If above items are checked. Request speaker to upload the slides for the talk
   - The slides need not be complete. A skeleton or an approximate idea is enough
