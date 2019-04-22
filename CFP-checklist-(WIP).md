@@ -25,10 +25,10 @@ not promoting their business.
 - [ ] The topic is ethical
   - Any part of the topic should not be infringement of privacy or other rights
 
+- [ ] No selling ice to the eskimos                
+  - Everyone in conference knows why we use python. If the proposal is stating the obvious, politely mention the speaker about it and give a suggestion on what could they change.
+
 - [ ] If above items are checked. Request speaker to upload the slides for the talk
   - The slides need not be complete. A skeleton or an approximate idea is enough
 
 - [ ] 2 minutes video pitch about the talk
-
-- [ ] No selling ice to the eskimos                
-  - Everyone in conference knows why we use python. If the proposal is stating the obvious, politely mention the speaker about it and give a suggestion on what could they change.
