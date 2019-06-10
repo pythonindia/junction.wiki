@@ -3,8 +3,8 @@ A CFP reviewer is a person who gets to review and vote proposals submitted to th
 This person should be -
 - Experienced in one of the fields of Python usage (eg - Machine Learning, Embedded Systems, Web development etc)
 - Have some prior experience with technical conferences - as a speaker or reviewer
-- Should be familiar with the Python community
-- Should not have applied with a talk proposal, and should not have any other conflicts of interest
+- Should be familiar with the Indian Python community
+- **Should not have applied with a talk proposal**, and should not have any other conflicts of interest
 
 ## How it works:
 - The CFP volunteers will guide the reviewer through the CFP portal (accounts setup etc)
