@@ -28,6 +28,8 @@ The more details you add to your proposal, you will bring more clarity to the se
 
 You can try to take a casual 2 minute video if possible and link it to the proposal. This will showcase your presentation style and the increases the odds of your proposal getting selected.
 
+You can check out a sample proposal outline [here](https://github.com/pythonindia/junction/wiki/Sample-Proposal-Outline).
+
 ## Promotional content
 
 The talk content should not look promotional. If you're talking about a commercialized project (including an open sourced one), make it sufficiently generic. Cover the alternatives and the flip-sides. Make the language neutral and objective.  
@@ -50,4 +52,3 @@ Here are some proposals from 2018 edition that we think are well written:
 - [https://in.pycon.org/cfp/2018/proposals/learn-guitar-via-python-programming-midi-parsing~bDAyd/](https://in.pycon.org/cfp/2018/proposals/learn-guitar-via-python-programming-midi-parsing~bDAyd/)
 
 (This is not to say that these topics are better than others. Its about how well the proposal is written)
-
