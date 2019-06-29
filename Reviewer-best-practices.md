@@ -20,6 +20,9 @@ Before this review, volunteers (the CFP work-group) have tried to get the author
 - While voting, make sure you add a meaningful comment. In case of a tie, we'll be using these comments to compare.
 - Please avoid using the most negative vote (-2) too often. It should be used only for talks that may be damaging to the conference.
 
+<a href='https://raw.githubusercontent.com/zerothabhishek/junction/docs-1/docs/images/reviewer-view-on-junction.png'><img src='https://raw.githubusercontent.com/zerothabhishek/junction/docs-1/docs/images/reviewer-view-on-junction.png' width='600'/>
+</a>
+
 ### Secrecy and conflict of interest
 
 The reviewers names will be kept secret, especially from the authors. This is to make sure there is no undue influence on the reviewers. The reviewers will be thanked and felicitated after the CFP process completes. **Please don't reveal your identity to the authors**.
