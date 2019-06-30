@@ -10,7 +10,7 @@ To see all the talks a specific category, the corresponding name can be clicked 
 Examples: [Core-Python](https://in.pycon.org/cfp/2019/proposals/?proposal_section=94#proposals), [Web development](https://in.pycon.org/cfp/2019/proposals/?proposal_section=97#proposals)
 
 ### Prior work
-Before this review, volunteers (the CFP work-group) have tried to get the authors to complete their proposals. This includes asking them to provide the presentation slides and an outline. This should be visible from the conversations in comments.
+Before this review, volunteers (the CFP work-group) have tried to get the authors to complete their proposals. That includes asking them to provide the presentation slides and an outline. This should be visible from the conversations in comments.
 
 ### The voting
 
