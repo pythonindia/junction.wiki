@@ -5,7 +5,7 @@ CFP reviewers review the talks submitted at PyCon India, and also cast votes on 
 
 
 ### The categories
-Reviewers are assigned to specific categories (like Core-Python, Machine Learning etc), and therefore they'll be authorized to review only the talks in their categories.  
+Reviewers are assigned to specific categories (like Core-Python, Machine Learning etc), and therefore they are authorized to review only the talks in their categories.  
 To see all the talks a specific category, the corresponding name can be clicked on the [listing page](https://in.pycon.org/cfp/2019/proposals/) right below the talk titles.  
 Examples: [Core-Python](https://in.pycon.org/cfp/2019/proposals/?proposal_section=94#proposals), [Web development](https://in.pycon.org/cfp/2019/proposals/?proposal_section=97#proposals)
 
