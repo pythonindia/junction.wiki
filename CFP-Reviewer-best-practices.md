@@ -1,7 +1,30 @@
 
 _This document is intended for CFP reviewers at PyCon India._
 
-CFP reviewers review the talks submitted at PyCon India, and also cast votes on them.
+[CFP reviewers](https://github.com/pythonindia/junction/wiki/CFP-Reviewer) review the talks submitted at PyCon India, and also cast votes on them. The final list of selected talks is based on these votes.  
+
+CFP reviewers, being experts in their domains, should evaluate talk proposals on the basis on technical depth. They should also look at present-ability, i.e, whether the proposal is suitable to be a conference talk.  
+
+## Process summary for CFP reviewers
+
+- Volunteers will setup an reviewer accounts. These accounts are authorized for certain categories alone (See _The categories_ section below)
+- To see all the proposals that you can review, head to [this page](https://in.pycon.org/cfp/2019/proposals/to_review/)
+- Feel free to ask for details/clarifications by using comments. See _The Comments_ section below.  
+- Proceed to vote when you're satisfied that the content is sufficient. There are six voting levels, each with a different weight.
+- Please add a meaningful comment while voting. In case of a tie, we'll use these comments to compare.
+- Please avoid using the most negative vote (-2) too often. It should be used only for talks that may be damaging to the conference.
+
+<a href='https://raw.githubusercontent.com/zerothabhishek/junction/docs-1/docs/images/reviewer-view-on-junction.png'><img src='https://raw.githubusercontent.com/zerothabhishek/junction/docs-1/docs/images/reviewer-view-on-junction.png' width='600'/>
+</a>
+
+
+### The Comments
+
+There are three kinds of comments - the **Comments**, the **Reviews**, and the **Reviewers Talk**.  
+**Comments** can be seen by the author, and everyone else too. An email is also sent.  
+**Reviews** can be seen by the author only. And an email is also sent).  
+**Reviewers Talk** is not seen by authors, and can be used to leave notes for other reviewers.   
+Best is to use **Comments**
 
 
 ### The categories
@@ -9,29 +32,40 @@ Reviewers are assigned to specific categories (like Core-Python, Machine Learnin
 To see all the talks a specific category, the corresponding name can be clicked on the [listing page](https://in.pycon.org/cfp/2019/proposals/) right below the talk titles.  
 Examples: [Core-Python](https://in.pycon.org/cfp/2019/proposals/?proposal_section=94#proposals), [Web development](https://in.pycon.org/cfp/2019/proposals/?proposal_section=97#proposals)
 
-### Prior work
-Before this review, volunteers (the CFP work-group) have tried to get the authors to complete their proposals. That includes asking them to provide the presentation slides and an outline. This should be visible from the conversations in comments.
 
-### The voting
+## The full review process:
 
-- To see all the proposals that you can review, head to [this page](https://in.pycon.org/cfp/2019/proposals/to_review/)
-- Ask for details/clarifications by using comments. There are three kinds of comments - the **Comments**, the **Reviews**, and the **Reviewers Talk**. Comments and Reviews can be seen by the author (an email is also sent). Comments can be seen by other people too (who are logged in). Reviewers Talk is not seen by authors, and can be used to leave notes for other reviewers. (Refer screenshot). Best is to use **Comments**
-- Proceed to vote when you're satisfied that the content is sufficient. There are six voting levels, each with a different weight (refer screenshot) 
-- While voting, make sure you add a meaningful comment. In case of a tie, we'll be using these comments to compare.
-- Please avoid using the most negative vote (-2) too often. It should be used only for talks that may be damaging to the conference.
+The review process comprises of three phases: 
 
-<a href='https://raw.githubusercontent.com/zerothabhishek/junction/docs-1/docs/images/reviewer-view-on-junction.png'><img src='https://raw.githubusercontent.com/zerothabhishek/junction/docs-1/docs/images/reviewer-view-on-junction.png' width='600'/>
-</a>
+#### Phase-1: Volunteer Review
 
-### Secrecy and conflict of interest
+**Conducted by**: the volunteers of the CFP workgroup.  
+**Aim:** Complete and detailed proposals. Volunteers work with the authors to make sure proposals are complete in all respects.  
+**Finishes when:** the proposal has sufficient details, outline and the slides.  
+
+#### Phase-2: Technical Review
+
+**Conducted by**: the CFP reviewers (who are technical experts in certain domains)  
+**Aim:** Review the proposals on technical merits, and vote on them  
+**Finishes when:** the CFP reviewer votes on the proposal  
+
+#### Phase-3: Rehearsals
+
+**Conducted by:** the volunteers of the CFP workgroup  
+**Aim:** make sure talks are ready for stage  
+**Finishes when:** the speaker presents the talk before the workgroup  
+
+## Other essentials:
+
+#### Secrecy and conflict of interest
 
 The reviewers names will be kept secret, especially from the authors. This is to make sure there is no undue influence on the reviewers. The reviewers will be thanked and felicitated after the CFP process completes. **Please don't reveal your identity to the authors**.
 
 Reviewers are not supposed to be submitting talk proposals themselves. They should also keep themselves free from any conflicts of interests - by not reviewing talks from their friends and colleagues. 
 
-### Code of conduct
+#### Code of conduct
 
-PyCon India's [code of conduct](https://in.pycon.org/2019/code-of-conduct.html) applies to the reviewers too.
+PyCon India's [code of conduct](https://in.pycon.org/2019/code-of-conduct.html) applies to the reviewers.
 
 ### Questions/suggestions
 
