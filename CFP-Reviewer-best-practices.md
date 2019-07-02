@@ -8,7 +8,8 @@ CFP reviewers, being experts in their domains, should evaluate talk proposals on
 ## Process summary for CFP reviewers
 
 - Volunteers will setup an reviewer accounts. These accounts are authorized for certain categories alone (See _The categories_ section below)
-- To see all the proposals that you can review, head to [this page](https://in.pycon.org/cfp/2019/proposals/to_review/)
+- To see all the proposals that you can review, head to [this page](https://in.pycon.org/cfp/2019/proposals/to_review/). Volunteers may also suggest proposals that are ready for review.
+- Prefer reviewing proposals that are more ready first. These proposals contain sufficient details, including the slides too. See about the Phases-1 in _The full review process_ section below.
 - Feel free to ask for details/clarifications by using comments. See _The Comments_ section below.  
 - Proceed to vote when you're satisfied that the content is sufficient. There are six voting levels, each with a different weight.
 - Please add a meaningful comment while voting. In case of a tie, we'll use these comments to compare.
