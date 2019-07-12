@@ -11,7 +11,7 @@ CFP reviewers, being experts in their domains, should evaluate talk proposals on
 - To see all the proposals that you can review, head to [this page](https://in.pycon.org/cfp/2019/proposals/to_review/). Volunteers may also suggest proposals that are ready for review.
 - Prefer reviewing proposals that are more ready first. These proposals contain sufficient details, including the slides too. See about the Phases-1 in _The full review process_ section below.
 - Feel free to ask for details/clarifications by using comments. See _The Comments_ section below.  
-- Proceed to vote when you're satisfied that the content is sufficient. There are six voting levels, each with a different weight.
+- **Proceed to vote when you're satisfied that the content is sufficient.** There are six voting levels, each with a different weight.
 - Please add a meaningful comment while voting. In case of a tie, we'll use these comments to compare.
 - Please avoid using the most negative vote (-2) too often. It should be used only for talks that may be damaging to the conference.
 
