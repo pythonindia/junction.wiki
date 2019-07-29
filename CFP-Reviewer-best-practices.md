@@ -25,7 +25,7 @@ There are three kinds of comments - the **Comments**, the **Reviews**, and the *
 **Comments** can be seen by the author, and everyone else too. An email is also sent.  
 **Reviews** can be seen by the author only. And an email is also sent).  
 **Reviewers Talk** is not seen by authors, and can be used to leave notes for other reviewers.   
-Best is to use **Comments**
+Best is to use **Reviews**
 
 
 ### The categories
