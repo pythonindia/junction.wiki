@@ -25,8 +25,8 @@ There are three kinds of comments - the **Comments**, the **Reviews**, and the *
 **Comments:** can be seen by the author, other reviewers and other logged-in users. An email is also sent to the author.  
 **Reviews:** can be seen by the author and other reviewers. And an email is also sent to the author).  
 **Reviewers Talk:** is not seen by authors, and can be used to leave notes for other reviewers.   
-Best is to use **Reviews**.
-
+Best is to use **Reviews**.  
+Note: Also, note that these comments are Markdown format supported. You have to write accordingly.
 
 ### The categories
 Reviewers are assigned to specific categories (like Core-Python, Machine Learning, etc), and therefore they are authorized to review only the talks in their categories.  
