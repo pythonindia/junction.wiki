@@ -33,7 +33,7 @@ We would like to express our deep appreciation and gratitude to the following la
   Speaks @ conferences (both India and abroad) also helps various conferences mainly for their programs and reviews.  
 
 ### Poruri Sai Rahul
-  rahulporuri.github.io  
+  https://rahulporuri.github.io  
   Scientific Software Developer with a background in Physics.
 
 ### Pranshu Bhatnagar
