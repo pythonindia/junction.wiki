@@ -32,6 +32,10 @@ We would like to express our deep appreciation and gratitude to the following la
   A pragmatic & passionate programmer, lean thinker, eXtreme Programming evangelist, hooked into Continuous Delivery. A mother of two lovely angels.  
   Speaks @ conferences (both India and abroad) also helps various conferences mainly for their programs and reviews.  
 
+### Niharika Krishnan
+  https://linkedin.com/in/niharikakrishnan  
+  Niharika Krishnan is a Machine Learning Engineer at TCS where she builds ML & NLP solutions for Walmart, US. With a passion for AI and when not at work, she focuses on projects in the healthcare space. She believes in leveraging technology to help people lead better lives. She has been contributing to the women in tech community as a Mentor for Python at Learn IT Girl and speaker at Google Women Techmakers & Global Diversity CFP meetups in Chennai. With her love for python and a will to encourage young women into tech, she took up the initiative of a PyLadies Chapter in Chennai.  
+
 ### Poruri Sai Rahul
   https://rahulporuri.github.io  
   Scientific Software Developer with a background in Physics.
@@ -46,6 +50,10 @@ We would like to express our deep appreciation and gratitude to the following la
   "Rajkumar founded Rignova, a cloud application company, in 2014, to cater the needs of manufacturing industry.
   He is a Production Engineering graduate from National Institute of Technology, Trichy. He worked for Tata Motors, Pune before creating Rignova. He is a self-taught programmer. His interest in Operations Research led to implementation and creation of many optimization algorithms.
   He loves Python and the Python Community. He has 10+ years of experience in Python programming. He also teaches python to students in schools and colleges through his workshops."
+
+### RS Nikhil Krishna
+  https://in.linkedin.com/in/rsnk96
+  Nikhil currently leads the AI team at Detect Technologies where we work on applying Artificial Intelligence in the Industrial Inspection and Asset Management space to improve productivity and safety, primarily through Computer Vision and Deep Learning
 
 ### Shagun Sodhani
   https://twitter.com/shagunsodhani  
