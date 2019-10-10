@@ -10,6 +10,7 @@ Logistics:
 - The venue provides HDMI and VGA adapters. Its better to bring your own adapter as well.
 - Keep a copy of the presentation material in a USB flash drive. So that it can be used in case the internet fails.
 - Update the **Speaker Info** section of your proposal with a two lines about you that may be used for announcements
+- Speakers need to sign an undertaking for recording and distribution - please sign it when you reach the venue. The content can be previewed [here](https://github.com/pythonindia/inpycon2019-tasks/wiki/Undertaking-for-recording-and-distribution)
 
 Inclusiveness:
 
