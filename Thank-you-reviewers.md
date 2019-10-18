@@ -14,6 +14,11 @@ We would like to express our deep appreciation and gratitude to the following la
   Aroma is a graduate fresh out of the National Institute of Technology, Warangal. As a techno-activist she has been a part of many projects that promote diversity and inclusion. She believes that Automation is the path to Inclusion. In 2018, she spoke at PyCon Hyderabad. She reads, writes and enjoys walking to explore places. An ML enthusiast she has about 20+ Coursera Certifications with the respective project work to support her learning in that field. Python is one of her favorite languages and hackathons her favorite party.  
   [LinkedIn](https://www.linkedin.com/in/aromarodrigues)
 
+### Gaurav G. Punjabi
+  Gaurav G. Punjabi is the co-founder of Coffee, a web and app development startup based out of Chennai. He mainly develops apps for the both platforms and has recently worked quite a bit in NLP for his projects. He is also part of Coffee Workshops, where he has organized workshops for Android development. Currently, apart from his work, you will find him tinkering with NLP in his personal project, Nebula.  
+  [LinkedIn](https://www.linkedin.com/in/gaurav-g-punjabi/)
+
+
 ### Gautam Ramachandra
   I am the CTO of MCG.ai, we empower businesses with AI and we have been doing it for a long time for some of the biggest companies. My passion is to do research in AI, bring the research to production and make impact on real world.  
   [LinkedIn](https://www.linkedin.com/in/gautamrbharadwaj/)
