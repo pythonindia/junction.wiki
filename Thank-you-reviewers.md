@@ -1,6 +1,6 @@
 ## Thanks to Reviewers
 
-We would like to express our deep appreciation and gratitude to the following ladies and gentlemen who participated in the review panel at PyCon India 2019. The talk selection process would not have been possible without their time and expertise.
+We would like to express our appreciation and gratitude to the following ladies and gentlemen who participated in the review panel at PyCon India 2019. The talk selection process would not have been possible without their effort and expertise. The review panel comprised of a few more people, who have chosen to stay anonymous. Many thanks to them too.
 
 ### Abhaya
   Co-Founder at Pothi.com. Came to Python for ReporLab. Stayed for Django.  
@@ -80,3 +80,4 @@ We would like to express our deep appreciation and gratitude to the following la
 ### Vaidheeswaran Archana
   Vaidheeswaran Archana is a graduate student at the National University of Singapore, working under Professor Dipti Srinivasan. She is also the co-founder of Next Tech Lab at SRM Institute of Science and Technology and is the head for the Women in Machine Learning and Data Science Chennai Chapter. Her achievements include winning the Smart India Hackathon 2017 as the first prize under the Ministry of Steel for using machine learning to detect power theft in India. Archana was also invited to the WiPDA conference in Xi’an China for presenting my work in GaN modeling of devices using machine learning, a collaboration with the University of Cambridge. She has around 3 IEEE Xplore Papers (1), (2), and 1 Elsevier papers for her contribution to the Electrical and Machine learning fields. She is part of the AI research lab at Saama Technologies  She is also an Intel software innovator. Her interests lie in machine learning, IoT and quantum computing.  
   [LinkedIn](https://www.linkedin.com/in/archana-iyer), [Twitter](https://twitter.com/ArchanaIyer1996), [Website](https://varchanaiyer.github.io/)
+
