@@ -82,5 +82,6 @@ We would like to express our appreciation and gratitude to the following ladies 
   [LinkedIn](https://www.linkedin.com/in/archana-iyer), [Twitter](https://twitter.com/ArchanaIyer1996), [Website](https://varchanaiyer.github.io/)
 
 
+---
 
-Note: This is the list of CFP reviewers for PyCon India 2019. There were several other people who contributed as volunteers, even with the CFP. They will be credited separately :)  
+**Note:** This is the list of CFP reviewers for PyCon India 2019. There were several other people who contributed as volunteers, even with the CFP. They will be credited separately :)  
