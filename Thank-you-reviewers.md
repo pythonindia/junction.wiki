@@ -81,3 +81,6 @@ We would like to express our appreciation and gratitude to the following ladies 
   Vaidheeswaran Archana is a graduate student at the National University of Singapore, working under Professor Dipti Srinivasan. She is also the co-founder of Next Tech Lab at SRM Institute of Science and Technology and is the head for the Women in Machine Learning and Data Science Chennai Chapter. Her achievements include winning the Smart India Hackathon 2017 as the first prize under the Ministry of Steel for using machine learning to detect power theft in India. Archana was also invited to the WiPDA conference in Xi’an China for presenting my work in GaN modeling of devices using machine learning, a collaboration with the University of Cambridge. She has around 3 IEEE Xplore Papers (1), (2), and 1 Elsevier papers for her contribution to the Electrical and Machine learning fields. She is part of the AI research lab at Saama Technologies  She is also an Intel software innovator. Her interests lie in machine learning, IoT and quantum computing.  
   [LinkedIn](https://www.linkedin.com/in/archana-iyer), [Twitter](https://twitter.com/ArchanaIyer1996), [Website](https://varchanaiyer.github.io/)
 
+
+
+Note: This is the list of CFP reviewers for PyCon India 2019. There were several other people who contributed as volunteers, even with the CFP. They will be credited separately :)  
