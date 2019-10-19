@@ -27,6 +27,10 @@ We would like to express our appreciation and gratitude to the following ladies 
   Confuzzled demi-geek wiggling devops wand. Current Devops Lead at DigitalAPICraft. Ex DevOps for Razorpay, ZoomCar and Hotstar.  
   [Twitter](https://twitter.com/hashfyre)
 
+### K. Shivaramakrishnan
+  I'm a data science researcher & nlp consultant at CCBR & HTIC, IIT madras. As a CTO & co.founder at Cephei, IIT madras, We develop state-of-the-art language processing platform services providing various solutions to Medical applications. As a freelancing consultant, I'm open to my contemporaries from multi-disciplinary backgrounds for ideas and solutions and in my free time I permaculture my garden.   
+  [Twitter](https://twitter.com/shiva_adam)
+
 ### Kiran Gangadharan
   Kiran is a Software Engineer at nilenso. Apart from building systems, he loves reading books and playing Go.  
   [Twitter](https://twitter.com/kirang89)
@@ -36,6 +40,10 @@ We would like to express our appreciation and gratitude to the following ladies 
   A pragmatic & passionate programmer, lean thinker, eXtreme Programming evangelist, hooked into Continuous Delivery. A mother of two lovely angels.  
   Speaks @ conferences (both India and abroad) also helps various conferences mainly for their programs and reviews.  
   [Twitter](https://twitter.com/leenasn)
+
+### Magesh Dhasayyan
+  I enjoy writing code to solve problems.   
+  [LinkedIn](https://www.linkedin.com/in/mageshdhasayyan/)
 
 ### Niharika Krishnan  
   Niharika Krishnan is a Machine Learning Engineer at TCS where she builds ML & NLP solutions for Walmart, US. With a passion for AI and when not at work, she focuses on projects in the healthcare space. She believes in leveraging technology to help people lead better lives. She has been contributing to the women in tech community as a Mentor for Python at Learn IT Girl and speaker at Google Women Techmakers & Global Diversity CFP meetups in Chennai. With her love for python and a will to encourage young women into tech, she took up the initiative of a PyLadies Chapter in Chennai.  
@@ -62,6 +70,11 @@ We would like to express our appreciation and gratitude to the following ladies 
 ### Shagun Sodhani
   Shagun is a graduate student at Montreal Institute for Learning Algorithms, supervised by Dr. Yoshua Bengio and Dr. Jian Tang. His research focuses on lifelong reinforcement learning - training AI systems that can interact with and learn from the physical world (reinforcement learning) and consistently improve as they do so without forgetting the previous knowledge (lifelong learning). He graduated in Computer Science from IIT Roorkee in 2015 and worked as a Machine Learning developer with the Machine Learning team at Adobe Systems for 2 years.   
   [Twitter](https://twitter.com/shagunsodhani)
+
+### Sharmila Gopirajan
+  A decade of Python and counting. Worked on a spectrum of projects ranging from data extraction,indexing, exploration and NLP to full stack web development (and yes, that means a dose of JS, sometimes Golang).  Long-term stock investor. Currently bootstrapping sitefitnesshq.com   
+  [Website](https://www.minvolai.com)
+
 
 ### Shubham Mittal
   Shubham is director at RedHunt Labs with 8+ years of experience in offensive / defensive security and Open Source Intelligence. He is author of DataSploit - an OSINT framework and runs ReconVillage at @defcon. He is review board member at BlackHat Asia, Insec-World Hongkong and RootConf(security) track. He works from the command line, uses vi and loves beer.  
