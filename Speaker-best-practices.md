@@ -23,22 +23,27 @@ The talk title can be straightforward/precise, or descriptive. Examples -
 ## The Description
 
 - Could you keep your description elaborate? It should state the problem, how you are trying to solve it, and the takeaway for the audience. 
-- Just to remind you, the description is where you can convince the selection team that you know what you are discussing. 
-- To improve it, you can add an outline section at the end of the description. The outline should list the topics you cover in the talk and roughly how much time you will take to deliver them.
+- To remind you, the description is where you can convince the selection team that you know what you are discussing. 
+- To improve it, add an outline section at the end of the description. The outline should list the topics you cover in the talk, and roughly how long you will take to deliver them.
 
 ## Making it even better
 
 - The more details you add to your proposal, you will bring more clarity to the selection committee. If you have your slides ready, don't hesitate to attach them to the proposal. It need not be complete; a skeleton/outline would also do. 
 - Please take a casual 2-minute video and link it to the proposal. This will showcase your presentation style and increase the chances of your proposal's selection.
 - You can check out a sample proposal outline [here](https://github.com/pythonindia/junction/wiki/Sample-Proposal-Outline).
+- Your proposal should stand out. Be creative and original in your approach to the topic. Offer fresh insights, new perspectives, or innovative solutions. Refrain from repeating what others have said before. **Plagiarism is strictly not allowed**.
+- When crafting your proposal, remember the audience. Consider their level of expertise, interests, and needs. Ensure your proposal is accessible and engaging for a diverse audience, including beginners, intermediate, and advanced Python developers.
+- Your proposal should show your expertise in the topic. Provide evidence of your experience, achievements, or contributions to the Python community. Mention any relevant publications, talks, or projects you have worked on.
+- Before submitting your proposal, proofread it for spelling, grammar, and clarity. Ask a friend or colleague to review it for you. Make sure your proposal is well-written and error-free.
+
 
 ## Promotional content
 
-- The talk content should not look promotional. Could you make it more generic if you're discussing a commercialized project (including an open-sourced one)? 
+- The talk content should not look promotional. Could you make it more generic if discussing a commercialized project (including an open-sourced one)? 
 - Cover the alternatives and the flip sides. Make the language neutral and objective.  
 - For example, instead of - 'Simplified infrastructure using AWS Lambda', try something like 'Simplified Infrastructure using function as a service, a comparative study across AWS, Azure, and GCP.'
 
-If you need to promote something, please contact the sponsorship team.
+If you need to promote something, please get in touch with the sponsorship team.
 
 ## The voting system
 
