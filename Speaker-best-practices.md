@@ -29,6 +29,7 @@ The talk title can be straightforward/precise, or descriptive. Examples -
 ## Making it even better
 
 - The more details you add to your proposal, you will bring more clarity to the selection committee. If you have your slides ready, don't hesitate to attach them to the proposal. It need not be complete; a skeleton/outline would also do. 
+- Use the speaker bio section to sell yourself. Could you show your previous work and explain why you are the right person to give this talk? But it's completely okay if you have not gained previous speaking experience.
 - Please take a casual 2-minute video and link it to the proposal. This will showcase your presentation style and increase the chances of your proposal's selection.
 - You can check out a sample proposal outline [here](https://github.com/pythonindia/junction/wiki/Sample-Proposal-Outline).
 - Your proposal should stand out. Be creative and original in your approach to the topic. Offer fresh insights, new perspectives, or innovative solutions. Refrain from repeating what others have said before. **Plagiarism is strictly not allowed**.
