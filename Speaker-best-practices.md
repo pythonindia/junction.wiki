@@ -1,4 +1,6 @@
 
+![pycon india 2023 logo](https://github.com/pythonindia/junction/assets/10120538/21c07608-a489-427e-8a1b-a9e1b7308442)
+
 ## Summary
 
 * Make the title informative and persuasive
