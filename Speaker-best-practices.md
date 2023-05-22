@@ -58,12 +58,18 @@ If you need to promote something, please don't hesitate to contact the sponsorsh
 
 - If you want to take a look into the previous editions' proposals, you can check those out on the following links:
 
+### Talk Proposals
+
   - [PyCon India 2021](https://in.pycon.org/cfp/pycon-india-2021/proposals/) (Will be added soon)
   - [PyCon India 2020](https://in.pycon.org/cfp/2020/proposals/)
   - [PyCon India 2019](https://in.pycon.org/cfp/2019/proposals/)
   - [PyCon India 2018](https://in.pycon.org/cfp/2018/proposals/)
   - [PyCon India 2017](https://in.pycon.org/cfp/2017/proposals/)
   - [PyCon India 2016](https://in.pycon.org/cfp/2016/proposals/)
+
+### Workshop Proposals
+
+- [PyCon India 2019 Workshop proposals](https://in.pycon.org/cfp/workshops-2019/proposals/)
 
 ## Have any more questions? We are here to help!
 Feel free to ping us on: 
