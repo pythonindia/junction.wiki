@@ -1,6 +1,3 @@
-
-![pycon india 2023 logo](https://github.com/pythonindia/junction/assets/10120538/21c07608-a489-427e-8a1b-a9e1b7308442)
-
 ## Summary
 
 * Make the title informative and persuasive
@@ -13,7 +10,7 @@
 
 ## Where to submit your proposal
 
-Read the [call for proposals editorial](https://in.pycon.org/cfp/pycon-india-2023/proposals/) for more information on writing proposals. Next, start with drafting your proposal in the [New Proposal](https://in.pycon.org/cfp/pycon-india-2023/proposals/create/) page after signing up for an account.
+Read the [call for proposals editorial](https://in.pycon.org/cfp/pycon-india-2023/proposals/) for more information on writing proposals. Next, start drafting your proposal in the [New Proposal](https://in.pycon.org/cfp/pycon-india-2023/proposals/create/) page after signing up for an account.
 
 ## The Title
 
@@ -35,7 +32,7 @@ The talk title can be straightforward/precise, or descriptive. Examples -
 ## Making it even better
 
 - The more details you add to your proposal, you will bring more clarity to the selection committee. If you have your slides ready, don't hesitate to attach them to the proposal. It need not be complete; a skeleton/outline would also do. 
-- Use the speaker bio section to sell yourself. Could you show your previous work and explain why you are the right person to give this talk? But it's completely okay if you have not gained previous speaking experience.
+- Use the speaker bio section to sell yourself. Could you show your previous work and explain why you are the right person to give this talk? But it's completely okay if you have yet to gain previous speaking experience.
 - Please take a casual 2-minute video and link it to the proposal. This will showcase your presentation style and increase the chances of your proposal's selection.
 - You can check out a sample proposal outline [here](https://github.com/pythonindia/junction/wiki/Sample-Proposal-Outline).
 - Your proposal should stand out. Be creative and original in your approach to the topic. Offer fresh insights, new perspectives, or innovative solutions. Refrain from repeating what others have said before. **Plagiarism is strictly not allowed**.
@@ -56,6 +53,17 @@ If you need to promote something, please don't hesitate to contact the sponsorsh
 
 - The CFP software (Junction) has a voting feature on the UI that allows anyone to vote on any proposals. 
 - However, the **votes are not used as a criterion for selection**. The selection team uses an entirely separate system to review the talks. 
+
+## Previous editions proposals
+
+- If you want to take a look into the previous editions' proposals, you can check those out on the following links:
+
+  - [PyCon India 2021](https://in.pycon.org/cfp/pycon-india-2021/proposals/) (Will be added soon)
+  - [PyCon India 2020](https://in.pycon.org/cfp/2020/proposals/)
+  - [PyCon India 2019](https://in.pycon.org/cfp/2019/proposals/)
+  - [PyCon India 2018](https://in.pycon.org/cfp/2018/proposals/)
+  - [PyCon India 2017](https://in.pycon.org/cfp/2017/proposals/)
+  - [PyCon India 2016](https://in.pycon.org/cfp/2016/proposals/)
 
 ## Have any more questions? We are here to help!
 Feel free to ping us on: 
