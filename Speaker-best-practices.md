@@ -60,7 +60,6 @@ If you need to promote something, please don't hesitate to contact the sponsorsh
 
 ### Talk Proposals
 
-  - [PyCon India 2021](https://in.pycon.org/cfp/pycon-india-2021/proposals/) (Will be added soon)
   - [PyCon India 2020](https://in.pycon.org/cfp/2020/proposals/)
   - [PyCon India 2019](https://in.pycon.org/cfp/2019/proposals/)
   - [PyCon India 2018](https://in.pycon.org/cfp/2018/proposals/)
