@@ -11,10 +11,14 @@
 * Don't let the talk look promotional
 * Don't bother about the voting system
 
+## Where to submit your proposal
+
+Read the [call for proposals editorial](https://in.pycon.org/cfp/pycon-india-2023/proposals/) for more information on writing proposals. Next, start with drafting your proposal in the [New Proposal](https://in.pycon.org/cfp/pycon-india-2023/proposals/create/) page after signing up for an account.
+
 ## The Title
 
 - The title will be the one-line elevator pitch for your talk. This will be your first impression of the selection committee and the audience. 
-- Your title will be listed with hundreds of proposals from various speakers; when the selection committee goes through them, even though selection doesn't solely depend on the talk title; remember, the first impression is the best impression.
+- Your title will be listed with hundreds of proposals from various speakers; when the selection committee goes through them, even though selection doesn't solely depend on the talk title; remember, the first impression is the best.
 - Your title will also be listed along with all the talks on the conference day for the audience to go through. They are going to decide which track to attend based on your title.
 
 The talk title can be straightforward/precise, or descriptive. Examples -
@@ -42,13 +46,18 @@ The talk title can be straightforward/precise, or descriptive. Examples -
 
 ## Promotional content
 
-- The talk content should not look promotional. Could you make it more generic if discussing a commercialized project (including an open-sourced one)? 
+- The talk content should not look promotional. Could you make it more generic to discuss a commercialized project (including an open-sourced one)? 
 - Cover the alternatives and the flip sides. Make the language neutral and objective.  
 - For example, instead of - 'Simplified infrastructure using AWS Lambda', try something like 'Simplified Infrastructure using function as a service, a comparative study across AWS, Azure, and GCP.'
 
-If you need to promote something, please get in touch with the sponsorship team.
+If you need to promote something, please don't hesitate to contact the sponsorship team.
 
 ## The voting system
 
 - The CFP software (Junction) has a voting feature on the UI that allows anyone to vote on any proposals. 
 - However, the **votes are not used as a criterion for selection**. The selection team uses an entirely separate system to review the talks. 
+
+## Have any more questions? We are here to help!
+Feel free to ping us on: 
+- [Zulip workgroup](https://pyconindia.zulipchat.com/join/ouroqnkry7mjpajmxgbvolfy/) or
+- Soumendra, CFP lead - [DM on Zulip](https://pyconindia.zulipchat.com/#narrow/pm-with/231777-Soumendra)
