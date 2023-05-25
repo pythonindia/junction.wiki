@@ -3,49 +3,7 @@ _This document is intended for CFP reviewers at PyCon India._
 
 [CFP reviewers](https://github.com/pythonindia/junction/wiki/CFP-Reviewer) review the talks submitted at PyCon India and cast their votes. The final list of selected talks is based on these votes.  
 
-CFP reviewers, being experts in their domains, should evaluate talk proposals based on technical depth. They should also look at presentability, i.e., whether the proposal suits a conference talk.  
-
-## Process summary for CFP reviewers
-
-- Volunteers will set up reviewer accounts. These accounts are authorized for specific categories alone (See _The categories_ section below)
-- To see all the proposals that you can review, head to [this page](https://in.pycon.org/cfp/pycon-india-2023/proposals/to_review/). Volunteers may also suggest proposals that are ready for review.
-- Prefer reviewing proposals that are more ready first. These proposals contain sufficient details, including the slides too. Please take a look at Phases-1 in _The entire review process_ section below.
-- Feel free to ask for details/clarifications by using comments. See _The Comments_ section below.  
-- **Proceed to vote when satisfied that the content is sufficient.** There are six voting levels (from -2 to 3), each weighing differently.
-- Please add a meaningful comment while voting. In case of a tie, we'll use these comments to compare.
-- Please avoid using the most negative vote (-2) too often. It should be used **only for talks that may damage the conference**.
-
-<a href='https://raw.githubusercontent.com/zerothabhishek/junction/docs-1/docs/images/reviewer-view-on-junction.png'><img src='https://raw.githubusercontent.com/zerothabhishek/junction/docs-1/docs/images/reviewer-view-on-junction.png' width='600'/>
-</a>
-
-### Vote for Proposal
-
-- After you are fully satisfied with the proposal review, you can vote.
-- Try to avoid as much bias and comparison with other proposals as possible. You should score a proposal on its merit.
-- You should use your best judgment to score from -2 to 3. 
-- After giving a score, you need to comment on the proposal on the following guidelines for every proposal you review:
-    1. Why do I think hundreds of people should spend 30 minutes watching this Talk?
-    2. Why do I think the proposal should not be selected?
-- In a few talks, you may need help to add good points or, in other cases, any bad points. That's ok. Please feel free to leave it blank.
-
-
-### The Comments
-
-There are three kinds of comments - the **Comments**, the **Reviews**, and the **Reviewers Talk**.  
-- **Comments:** can be seen by the author, other reviewers, and logged-in users. An email is also sent to the author.  
-- **Reviews:** can be seen by the author and other reviewers. And an email is also sent to the author).  
-- **Reviewers Talk** is not seen by authors and can be used to leave notes for other reviewers.   
-
-The best is to use **Reviews**. Please feel free to ask/suggest the proposer if you have any questions/suggestions.
-These comments are in Markdown format supported. Please make sure to write accordingly.
-
-
-### The categories
-
-- Reviewers are assigned to specific categories (like `Core-Python`, `Data Science, AI/ML`, etc.) and are therefore authorized to review only the talks in their categories.  
-- The corresponding name can be clicked on the [listing page](https://in.pycon.org/cfp/pycon-india-2023/proposals/) right below the talk titles to see all the talks in a specific category.  
-Examples: [Core-Python](https://in.pycon.org/cfp/pycon-india-2023/proposals/?proposal_section=120#proposals), [Data Science, AI/ML](https://in.pycon.org/cfp/pycon-india-2023/proposals/?proposal_section=123#proposals)
-
+CFP reviewers, being experts in their domains, should evaluate talk proposals based on technical depth. They should also consider presentability, i.e., whether the proposal suits a conference talk.  
 
 ## The complete review process:
 
@@ -68,6 +26,48 @@ The review process comprises three phases:
 - **Conducted by:** the volunteers of the CFP workgroup  
 - **Aim:** Make sure talks are ready for the stage  
 - **Finishes when:** The speaker presents the talk before the workgroup  
+
+
+## Process summary for CFP reviewers
+
+- Volunteers will set up reviewer accounts. These accounts are authorized for specific categories alone (See _The categories_ section below)
+- To see all the proposals that you can review, head to [this page](https://in.pycon.org/cfp/pycon-india-2023/proposals/to_review/). Volunteers may also suggest proposals that are ready for review.
+- Prefer reviewing proposals that are more ready first. These proposals contain sufficient details, including the slides too. Please look at Phases-1 in _The entire review process_ section above.
+- Feel free to ask for details/clarifications by using comments. See _The Comments_ section below.  
+- **Proceed to vote when satisfied that the content is sufficient.** There are six voting levels (from -2 to 3), each weighing differently.
+- Please add a meaningful comment while voting. In case of a tie, we'll use these comments to compare.
+- Please avoid using the most negative vote (-2) too often. It should be used **only for talks that may damage the conference**.
+
+<a href='https://raw.githubusercontent.com/zerothabhishek/junction/docs-1/docs/images/reviewer-view-on-junction.png'><img src='https://raw.githubusercontent.com/zerothabhishek/junction/docs-1/docs/images/reviewer-view-on-junction.png' width='600'/>
+</a>
+
+### The Comments
+
+There are three kinds of comments - the **Comments**, the **Reviews**, and the **Reviewers Talk**.  
+- **Comments:** can be seen by the author, other reviewers, and logged-in users. An email is also sent to the author.  
+- **Reviews:** can be seen by the author and other reviewers. And an email is also sent to the author).  
+- **Reviewers Talk** is not seen by authors and can be used to leave notes for other reviewers.   
+
+The best is to use **Reviews**. Please feel free to ask/suggest the proposer if you have any questions/suggestions.
+These comments are in Markdown format supported. Please make sure to write accordingly.
+
+
+### The categories
+
+- Reviewers are assigned to specific categories (like `Core-Python`, `Data Science, AI/ML`, etc.) and are therefore authorized to review only the talks in their categories.  
+- The corresponding name can be clicked on the [listing page](https://in.pycon.org/cfp/pycon-india-2023/proposals/) right below the talk titles to see all the talks in a specific category.  
+Examples: [Core-Python](https://in.pycon.org/cfp/pycon-india-2023/proposals/?proposal_section=120#proposals), [Data Science, AI/ML](https://in.pycon.org/cfp/pycon-india-2023/proposals/?proposal_section=123#proposals)
+
+### Vote for Proposal
+
+- You can vote after you are fully satisfied with the proposal review.
+- Try to avoid as much bias and comparison with other proposals as possible. You should score a proposal on its merit.
+- You should use your best judgment to score from -2 to 3. 
+- After giving a score, you need to comment on the proposal on the following guidelines for every proposal you review:
+    1. Why do I think hundreds of people should spend 30 minutes watching this Talk?
+    2. Why do I think the proposal should not be selected?
+- In a few talks, you may need help to add good points or, in other cases, any bad points. That's ok. Please feel free to leave it blank.
+
 
 ## Other essentials:
 
