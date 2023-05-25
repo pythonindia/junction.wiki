@@ -87,4 +87,4 @@ Contact the CFP team at cfp@in.pycon.org, or on [Zulip chat](https://pyconindia.
 
 
 > Remember how you will Review will affect thousands of attendees and their valuable two days. Please be sure to use this responsibility wisely. 
--- [@zerothaabhishek](https://github.com/zerothabhishek), PyCon India 2019 CFP lead
+-- [@zerothabhishek](https://github.com/zerothabhishek), PyCon India 2019 CFP lead
