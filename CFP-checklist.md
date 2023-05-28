@@ -7,7 +7,7 @@ Our aim here is to improve the speaker's CFP(Call for Proposal) so that we can m
 - [ ] CoC(Code of Conduct) also applies to organizers and volunteers
 
 
-## CFP Checklist  
+## CFP Checklist
 
 - [ ] The title and description don't look like a sales talk                 
   - Speakers can discuss their interesting open-source libraries or projects but ensure they are
@@ -26,7 +26,7 @@ not promoting their business.
   - Any part of the topic should not be an infringement of privacy or other rights
 
 - [ ] No selling ice to the Eskimos                
-  - Everyone in the conference knows why we use Python. If the proposal is stating the obvious, politely mention the speaker and suggest what they could change.
+  - Everyone in the conference knows why we use Python. If the proposal states the obvious, politely mention the speaker and suggest what they could change.
 
 - [ ] If the above items are checked. Request the speaker to upload the slides for the talk
   - The slides need not be complete. A skeleton or an approximate idea is enough
