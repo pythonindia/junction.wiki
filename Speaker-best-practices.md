@@ -4,7 +4,7 @@
 * Add sufficient detail to the description
 * Add a two-minute video
 * Add slides if present
-* Keep the [code of conduct](https://in.pycon.org/2019/code-of-conduct.html) in mind
+* Keep the [code of conduct](https://in.pycon.org/2023/code-of-conduct) in mind
 * Don't let the talk look promotional
 * Don't bother about the voting system
 
