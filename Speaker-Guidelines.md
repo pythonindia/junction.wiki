@@ -9,9 +9,9 @@
 
 ### Inclusiveness:
 
-- For the benefit of visually impaired attendees in the audience, presenters are recommended that all slides, videos and visual demos be described in speech.
-- Please use English as the language for the presentation. Since the audience is pan India and even international, this is the best choice.
+- For the benefit of visually impaired attendees in the audience, presenters are recommended that all slides, videos, and visual demos be described in speech.
+- Please use English as the language for the presentation. This is the best choice since the audience is pan-India and even international.
 
 ### Code of conduct:
 
-The [PyCon code of conduct](https://in.pycon.org/2019/code-of-conduct.html) is applicable to the speakers, and shall be enforced seriously. Please refrain from using sexually explicit or violent material in presentations. Sexual language or imagery is inappropriate for all aspects of the conference, including talks and exhibits.
+The [PyCon code of conduct](https://in.pycon.org/2023/code-of-conduct/) applies to the speakers and shall be enforced seriously. Please refrain from using sexually explicit or violent material in presentations. Sexual language or imagery is inappropriate for all aspects of the conference, including talks and exhibits.
