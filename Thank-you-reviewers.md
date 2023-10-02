@@ -1,6 +1,36 @@
-## Thanks to Reviewers
+## PyCon India 2023
 
-We would like to express our appreciation and gratitude to the following ladies and gentlemen who participated in the review panel at PyCon India 2019. The talk selection process would not have been possible without their effort and expertise. The review panel comprised of a few more people, who have chosen to stay anonymous. Many thanks to them too.
+Pycon India 2023 wholeheartedly thanks the following volunteers (in alphabetic order) who participated in the review process to select talks and workshops at PyCon India 2023. Because of their dedication and expertise, we were able to select the best and most appropriate proposals that would impress the conference attendees. The review panel consists of more volunteers who have chosen to stay anonymous. We also thank them too.
+
+
+### Aman Pandey
+
+Aman Pandey advocates Free Software, Free Education, and Open Research. His professional expertise primarily lies in Natural Language Processing and Recommendation Engines. Lately, he has been immersing himself in the world of Mathematics, approaching it from a unique perspective and with a newfound enthusiasm. Additionally, he is actively pioneering the application of Data Science within Astronomy, Wildlife Conservation, and Environmental Preservation.
+Aman is a passionate and driven individual who constantly seeks new ways to learn and grow. He is a valuable asset to any team and is sure to make a positive impact on any project he is involved in.
+Linkedin 
+
+### Ashok Tankala
+
+Ashok is a Leadership Coach and Tech Advisor for product-based companies. He worked as a CTO at KC Overseas Education & worked in multiple roles with CarDekho from its inception till he became Unicorn. Ashok has 16 years of experience in the software industry & excels at building and leading multiple applications and teams. He loves coding & teaching. Right now building piptrends.com (pip trends will help you get package downloads stats and their information. Spot trends, pick the winner!) and running a YouTube channel for teaching coding in Telugu.
+https://www.linkedin.com/in/ashoktankala
+
+### Pavan Govindaraju
+
+Pavan is a Technical Lead at OSI Digital, Hyderabad. He works primarily on distributed systems and ML engineering. Previously, he was an early member of Teachmint, a high-growth startup that catered to more than 10 million users focused on technical infrastructure for the education sector. He also contributed to 15+ journal articles and international conference presentations on scientific computing. He is also an active open-source contributor to distributed systems, machine learning, and scientific computing. He holds a B.Tech from the Indian Institute of Technology, Bombay, and an MS from Stanford University.
+https://in.linkedin.com/in/pavan-g-71236420b
+
+
+
+### Samir Thakkar 
+
+Samir Thakkar is a chartered accountant who spends most of his waking moments trying to become a proficient Python developer. He consults with various medium and small enterprises in taxation and finance. Samir is eager to enhance his algo trading skills and visualize voluminous legal case laws to comprehend verdicts better. Additionally, he has been experimenting with the APIs of RERA websites.
+
+
+
+## PyCon India 2019
+
+We want to express our appreciation and gratitude to the following ladies and gentlemen who participated in the review panel at PyCon India 2019. The talk selection process was only possible with their effort and expertise. The review panel comprised a few more people who have chosen to stay anonymous. Many thanks to them, too.
+
 
 ### Abhaya
   Co-Founder at Pothi.com. Came to Python for ReporLab. Stayed for Django.  
