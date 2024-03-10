@@ -1,1 +1,1 @@
-![LinkedIn cover - PyconInd2023](https://github.com/pythonindia/junction/assets/10120538/c4982f8f-0c9d-4781-8a09-71bb612a634d)
+![PyCon_2024](https://github.com/pythonindia/junction/assets/5357586/1a8d16e8-c787-4052-beb6-dc3916df65f2)
