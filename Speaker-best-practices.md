@@ -66,12 +66,12 @@ If you need to promote something, please don't hesitate to contact the sponsorsh
   - [PyCon India 2017](https://in.pycon.org/cfp/2017/proposals/)
   - [PyCon India 2016](https://in.pycon.org/cfp/2016/proposals/)
 
-### Workshop Proposals
+### Workshop Proposals 
 
+- [PyCon India 2023](https://in.pycon.org/cfp/pycon-india-2023/proposals/?proposal_type=25#proposals)
 - [PyCon India 2019](https://in.pycon.org/cfp/workshops-2019/proposals/)
 
 ## Have any more questions? We are here to help!
 Feel free to ping us on: 
 - [Zulip workgroup](https://pyconindia.zulipchat.com/join/ouroqnkry7mjpajmxgbvolfy/) or
-- Soumendra, CFP lead - [DM on Zulip](https://pyconindia.zulipchat.com/#narrow/pm-with/231777-Soumendra) or
-- Dr. Murali, CFP shadow lead - [DM on Zulip](https://pyconindia.zulipchat.com/#narrow/dm/349031-Muralidharan,-M)
+- Dr. Murali, CFP lead - [DM on Zulip](https://pyconindia.zulipchat.com/#narrow/dm/349031-Muralidharan,-M)
